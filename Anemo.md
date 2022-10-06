@@ -6,17 +6,21 @@ _In-game blurb: "A lone wind whipped explorer sits perched on a cliff side, a th
 
 ## Powers
 **Fleet Footed** 🟢
+
 _"You are quicker on your feet than others."_
 +0.03 to your movement speed at all times.
 
 **Fall Damage Invulnerability** 🟢
+
 _"Fall damage does not affect you."_
 You are immune to fall damage.
 
-**Wise**
+**Wise** 🟢
+
 _Anemo is also the aspect of wisdom and knowledge. You gain a little more experience upon picking up an experience orb. Way to go, smarty pants._
 Experience gain upon picking up an orb is increased by 0.2x
 
-**Chained**
+**Chained** 🔴
+
 _When you aren't exposed to the sky, you become slower in combat._
 -0.3 attack speed when not exposed to open sky.
