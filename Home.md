@@ -2,7 +2,7 @@
 
 _**The wiki is currently a work in progress. Please check back for updates.**_
 
-Aspects is a mod intended to contribute to Minecraft's combat system, along with adding features that feel a bit more unique than the regular Origins that are out there. Currently, two new origin layers are added by this mod: the **Aspects** and the **Types** that fall under them. These can be found on the wiki's navigation, detailing what each one does.
+Aspects is a mod intended to contribute to Minecraft's combat system, along with adding features that feel a bit more unique than the regular Origins that are out there. Currently, two new origin layers are added by this mod: the **[Aspects](https://github.com/Fishplex/Aspects/wiki/Aspects)** and the **Types** that fall under them. These can be found on the wiki's navigation, detailing what each one does.
 
 ***
 
