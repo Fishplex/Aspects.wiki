@@ -10,7 +10,6 @@ As the mod's namesake, Aspects are the first layer added by the mod. Upon joinin
 * Vacuos
 
 # Anemo
-## Summary
 _In-game blurb: "A lone wind whipped explorer sits perched on a cliff side, a thick book fit for an academic's mind in hand. There they sit, absently watching as the pages detailing the grand discoveries of generations comprised of scholars and adventurers flip from the movement of the wind."_
 
 **Anemo** is the Aspect of air and the wind. In occult tradition, the element of air represents knowledge, intelligence, logic, practicality and optimism. It is the element of the mind.
@@ -25,16 +24,19 @@ _"You are quicker on your feet than others."_
 +0.03 to your movement speed at all times.
 
 
+
 **Fall Damage Invulnerability** 🟢
 
 _"Fall damage does not affect you."_
 You are immune to fall damage.
 
 
+
 **Wise** 🟢
 
 _Anemo is also the aspect of wisdom and knowledge. You gain a little more experience upon picking up an experience orb. Way to go, smarty pants._
 Experience gain upon picking up an orb is increased by 0.2x
+
 
 
 **Chained** 🔴
