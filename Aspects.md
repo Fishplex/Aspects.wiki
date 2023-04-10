@@ -104,3 +104,48 @@ _You can breathe underwater._
 
 _Fire hurts you a lot more than it normally would._
 +2 fire damage when bursting into flames.
+
+
+
+***
+
+
+# Ordo
+_In-game blurb: "Tales of old speak of mages and paladins with healing properties and the power of light in their palms, besting their foes and aiding allies in need."_
+
+**Ordo** is the Aspect of order, purity and light. It represents creation and stability.
+
+
+## 🕯️ Powers
+
+**Holy Light** 🟢
+
+_You do more damage during the daytime._
++1 attack damage during day.
+
+ 
+
+**Positive Influence** 🟢
+
+_As every natural morning passes, you have a small chance to gain the Hero of the Village effect._
+
+ 
+
+**Holy Affinity** 🟢
+
+_You do more damage against the undead._
++3 generic damage against the undead.
+
+ 
+
+**Darkness Damage** 🔴
+
+_You take more damage from wither damage._
++2 generic damage when taking wither damage.
+
+ 
+
+**Night Aversion** 🔴
+
+_You are weakened at nighttime._
+-0.05 attack damage at night.
