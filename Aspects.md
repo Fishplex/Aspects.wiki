@@ -8,6 +8,7 @@ As the mod's namesake, Aspects are the first layer added by the mod. Upon joinin
 * Perditio
 * Pyro
 * Vacuos
+
  
 
 **Legend:**
