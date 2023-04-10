@@ -9,7 +9,9 @@ As the mod's namesake, Aspects are the first layer added by the mod. Upon joinin
 * Pyro
 * Vacuos
  
+
 **Legend:**
+
 🟢 = Strength (positive power). Benefits the user.
 
 🔵 = Trait (neutral power). Affects the user with no particular benefit or disadvantage.
