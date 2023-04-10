@@ -20,14 +20,14 @@ _In-game blurb: "A lone wind whipped explorer sits perched on a cliff side, a th
 
 **Fleet Footed** 🟢
 
-_"You are quicker on your feet than others."_
+_You are quicker on your feet than others._
 +0.03 to your movement speed at all times.
 
  
 
 **Fall Damage Invulnerability** 🟢
 
-_"Fall damage does not affect you."_
+_Fall damage does not affect you._
 You are immune to fall damage.
 
  
@@ -58,14 +58,14 @@ _In-game blurb: "Tales are told of the rock-people who used to dwell deep below 
 
 **Resistance** 🟢
 
-_"You have more natural armour points than other aspect users."_
+_You have more natural armour points than other aspect users._
 +4 armour points.
 
  
 
 **Deepdweller** 🟢
 
-_"Formed of rock and stone, you are strengthened when you are deep underground. You do significantly more damage when below Y 30."_
+_Formed of rock and stone, you are strengthened when you are deep underground. You do significantly more damage when below Y 30._
 +4 attack damage <=Y 30.
 
  
