@@ -74,3 +74,33 @@ _Formed of rock and stone, you are strengthened when you are deep underground. Y
 
 _You take more damage from explosions._
 +2 explosion damage.
+
+
+***
+
+
+# Hydro
+_In-game blurb: "The siren song of the ever-changing Hydro in the depths is echoed throughout deep and shallow waters, whispered to the unlucky sailor lost at sea."_
+
+**Hydro** is the Aspect of water. Water is associated with change, emotions and intuition. 
+
+
+## Powers
+
+**Watery Persistence** 🟢
+
+_You have slightly increased max health._
++2 max health.
+
+ 
+
+**Gills** 🟢
+
+_You can breathe underwater._
+
+ 
+
+**Evaporation** 🔴
+
+_Fire hurts you a lot more than it normally would._
++2 fire damage when bursting into flames.
