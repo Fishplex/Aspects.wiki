@@ -43,3 +43,30 @@ Experience gain upon picking up an orb is increased by 0.2x
 
 _When you aren't exposed to the sky, you become slower in combat._
 -0.3 attack speed when not exposed to open sky.
+
+
+***
+
+
+# Geo
+_In-game blurb: "Tales are told of the rock-people who used to dwell deep below the land, feeding off ore and slate where they could. Creatures of massive size, the people of Geo are more than a legend."_
+
+**Geo** is the Aspect of earth and stone. The element of earth is associated with straight-forwardness, strength and protection. 
+
+
+## Powers
+
+**Resistance** 🟢
+
+_"You have more natural armour points than other aspect users."_
++4 armour points.
+
+**Deepdweller** 🟢
+
+_"Formed of rock and stone, you are strengthened when you are deep underground. You do significantly more damage when below Y 30."_
++4 attack damage <=Y 30.
+
+**Crystalline** 🔴
+
+_You take more damage from explosions._
++2 explosion damage.
