@@ -61,10 +61,14 @@ _In-game blurb: "Tales are told of the rock-people who used to dwell deep below 
 _"You have more natural armour points than other aspect users."_
 +4 armour points.
 
+ 
+
 **Deepdweller** 🟢
 
 _"Formed of rock and stone, you are strengthened when you are deep underground. You do significantly more damage when below Y 30."_
 +4 attack damage <=Y 30.
+
+ 
 
 **Crystalline** 🔴
 
