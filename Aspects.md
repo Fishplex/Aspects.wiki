@@ -15,7 +15,7 @@ _In-game blurb: "A lone wind whipped explorer sits perched on a cliff side, a th
 **Anemo** is the Aspect of air and the wind. In occult tradition, the element of air represents knowledge, intelligence, logic, practicality and optimism. It is the element of the mind.
 
 
-## Powers
+## 🎐 Powers
 
 
 **Fleet Footed** 🟢
@@ -54,7 +54,7 @@ _In-game blurb: "Tales are told of the rock-people who used to dwell deep below 
 **Geo** is the Aspect of earth and stone. The element of earth is associated with straight-forwardness, strength and protection. 
 
 
-## Powers
+## 🪨 Powers
 
 **Resistance** 🟢
 
@@ -85,7 +85,7 @@ _In-game blurb: "The siren song of the ever-changing Hydro in the depths is echo
 **Hydro** is the Aspect of water. Water is associated with change, emotions and intuition. 
 
 
-## Powers
+## 💦 Powers
 
 **Watery Persistence** 🟢
 
