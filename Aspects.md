@@ -8,10 +8,12 @@ As the mod's namesake, Aspects are the first layer added by the mod. Upon joinin
 * Perditio
 * Pyro
 * Vacuos
-
+ 
 **Legend:**
 🟢 = Strength (positive power). Benefits the user.
+
 🔵 = Trait (neutral power). Affects the user with no particular benefit or disadvantage.
+
 🔴 = Affliction (negative power). Hinders the user.
 
 # Anemo
