@@ -9,6 +9,11 @@ As the mod's namesake, Aspects are the first layer added by the mod. Upon joinin
 * Pyro
 * Vacuos
 
+**Legend:**
+🟢 = Strength (positive power). Benefits the user.
+🔵 = Trait (neutral power). Affects the user with no particular benefit or disadvantage.
+🔴 = Affliction (negative power). Hinders the user.
+
 # Anemo
 _In-game blurb: "A lone wind whipped explorer sits perched on a cliff side, a thick book fit for an academic's mind in hand. There they sit, absently watching as the pages detailing the grand discoveries of generations comprised of scholars and adventurers flip from the movement of the wind."_
 
@@ -149,3 +154,46 @@ _You take more damage from wither damage._
 
 _You are weakened at nighttime._
 -0.05 attack damage at night.
+
+
+***
+
+
+# Perditio
+_In-game blurb: "Shrouded in darkness and mystery, Perditio users are said to have bones derived from the void, their ancestors the creators of the worlds."_
+
+**Perditio** is the Aspect of destruction and chaos. It's associated with discord, conflict and rebirth.
+
+
+## 💀 Powers
+
+**Night Strength** 🟢
+
+_You do more damage during the nighttime._
++1 attack damage at night
+
+ 
+
+**Wither Damage** 🟢
+
+_Your attacks do wither damage._
++0.05 wither damage every hit.
+
+ 
+
+**Undead** 🔵
+
+_You are undead. You don't burn in the sun, but you have the other side effects of being deceased, such as reversed health and damage potions._
+
+ 
+
+**Void Teleport** 🔵
+
+_When you fall into the void, you will be teleported high up into the air in the center of the overworld regardless of the dimension you are currently in._
+
+ 
+
+**Day Aversion** 🔴
+
+_You are weakened at daytime._
+-0.03 attack damage during daytime.
