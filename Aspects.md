@@ -202,3 +202,49 @@ _When you fall into the void, you will be teleported high up into the air in the
 
 _You are weakened at daytime._
 -0.03 attack damage during daytime.
+
+
+***
+
+
+# Pyro
+_In-game blurb: "A new adventure awaits the seasoned traveller, one who seems to never tire of the endless paths they travel. After a long day of trudging through harsh terrain, a seat by the warm light of the campfire is most comforting."_
+
+**Pyro** represents fire. The element is associated with passion, energy, life and power.
+
+
+## 🔥 Powers
+
+**Fire Immunity** 🟢
+
+_You are immune to fire damage._
+
+ 
+
+**Homely Strength** 🟢
+
+_You do more damage whilst in the Nether._
++0.4 generic damage in the Nether.
+
+ 
+
+**Hot Feet** 🔵
+
+_Ice and snow underneath you will melt._
+
+ 
+
+**Water Damage** 🔴
+
+_When you touch water, you receive damage._
++1 damage every 40 ticks.
+
+
+
+***
+
+
+# Vacuos
+_In-game blurb: "Devoid of any Aspect, the origins of Vacuos are unknown."_
+
+**Vacuos** is the void aspect. Equivalent of choosing Human in classic Origins.
